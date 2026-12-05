@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú | Café Aroma de Copán</title>
+  <meta name="description" content="Menú de Café Aroma de Copán: bebidas calientes, frías y postres caseros con precios.">
+  <meta name="author" content="Cristhian Campos">
+
+  <!-- Tipografías: Lora (títulos) y Nunito Sans (párrafos) + iconos Material Symbols -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;1,500&family=Nunito+Sans:wght@300;400;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,300,0,0">
+
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ================= HEADER: menú superior que lleva a cada página ================= -->
+  <header class="encabezado">
+    <a href="index.html" class="logo">
+      <span class="material-symbols-rounded" aria-hidden="true">coffee</span>
+      Aroma de Copán
+    </a>
+
+    <nav class="nav" id="navPrincipal" aria-label="Menú principal">
+      <ul class="nav-lista">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html" aria-current="page">Menú</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- Botón hamburguesa: solo se ve en móvil y tableta -->
+    <button class="btn-menu" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="navPrincipal">
+      <span class="material-symbols-rounded" aria-hidden="true">menu</span>
+    </button>
+  </header>
+
+  <!-- ================= SIDEBAR: accesos rápidos (se puede plegar) ================= -->
+  <aside class="sidebar" aria-label="Accesos rápidos">
+    <header class="sidebar_header">
+      <span class="sidebar_titulo">Accesos rápidos</span>
+      <button class="sidebar_toogler" aria-label="Plegar barra lateral">
+        <span class="material-symbols-rounded" aria-hidden="true">chevron_left</span>
+      </button>
+    </header>
+
+    <nav class="sidebar_nav" aria-label="Accesos rápidos">
+      <ul class="nav_list">
+        <li>
+          <a href="https://wa.me/50499999999" class="nav_link" target="_blank" rel="noopener">
+            <span class="nav_icon material-symbols-rounded" aria-hidden="true">chat</span>
+            <span class="nav_label">Pedir por WhatsApp</span>
+          </a>
+        </li>
+        <li>
+          <a href="contacto.html#horario" class="nav_link">
+            <span class="nav_icon material-symbols-rounded" aria-hidden="true">schedule</span>
+            <span class="nav_label">Horario</span>
+          </a>
+        </li>
+        <li>
+          <a href="contacto.html#ubicacion" class="nav_link">
+            <span class="nav_icon material-symbols-rounded" aria-hidden="true">location_on</span>
+            <span class="nav_label">Ubicación</span>
+          </a>
+        </li>
+        <li>
+          <a href="index.html#promo" class="nav_link">
+            <span class="nav_icon material-symbols-rounded" aria-hidden="true">local_offer</span>
+            <span class="nav_label">Promoción</span>
+          </a>
+        </li>
+      </ul>
+
+      <div>
+        <p class="sidebar_promo">
+          <strong>2x1 en americanos</strong>
+          Lunes y martes de 2:00 a 4:00 p.m.
+        </p>
+        <ul class="nav_list">
+          <li>
+            <button class="nav_link" id="btnTema" aria-label="Cambiar a tema oscuro">
+              <span class="nav_icon material-symbols-rounded" aria-hidden="true">dark_mode</span>
+              <span class="nav_label">Tema oscuro</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </aside>
+
+  <main>
+    <section class="cabecera-pagina">
+      <h1>Nuestro menú</h1>
+      <p>Todas las bebidas se preparan con café de Copán. Precios en lempiras.</p>
+    </section>
+
+    <section class="seccion" aria-label="Productos">
+      <!-- Botones de filtro: el JS lee data-filtro -->
+      <div class="filtros">
+        <button class="filtro activo" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button class="filtro" data-filtro="caliente" aria-pressed="false">Calientes</button>
+        <button class="filtro" data-filtro="fria" aria-pressed="false">Frías</button>
+        <button class="filtro" data-filtro="postre" aria-pressed="false">Postres</button>
+      </div>
+
+      <div class="productos">
+        <article class="producto tarjeta" data-categoria="caliente">
+          <img src="img/espresso.jpg" alt="Taza de espresso con crema sobre un plato">
+          <div class="producto-info">
+            <h3>Espresso</h3>
+            <p>Corto e intenso, con notas a chocolate.</p>
+            <p class="precio">L 35</p>
+          </div>
+        </article>
+        <article class="producto tarjeta" data-categoria="caliente">
+          <img src="img/americano.jpg" alt="Taza de café negro sobre una mesa">
+          <div class="producto-info">
+            <h3>Americano</h3>
+            <p>Espresso alargado con agua caliente.</p>
+            <p class="precio">L 40</p>
+          </div>
+        </article>
+        <article class="producto tarjeta" data-categoria="caliente">
+          <img src="img/capuchino.jpg" alt="Capuchino con arte latte en forma de hoja">
+          <div class="producto-info">
+            <h3>Capuchino</h3>
+            <p>Espresso, leche y una capa de espuma.</p>
+            <p class="precio">L 55</p>
+          </div>
+        </article>
+        <article class="producto tarjeta" data-categoria="caliente">
+          <img src="img/latte.jpg" alt="Café latte en taza blanca">
+          <div class="producto-info">
+            <h3>Latte</h3>
+            <p>Más leche y una espuma suave.</p>
+            <p class="precio">L 60</p>
+          </div>
+        </article>
+        <article class="producto tarjeta" data-categoria="fria">
+          <img src="img/frappe.jpg" alt="Vaso de frappé de café sobre una mesa de madera">
+          <div class="producto-info">
+            <h3>Frappé de café</h3>
+            <p>Café frío batido con hielo.</p>
+            <p class="precio">L 70</p>
+          </div>
+        </article>
+        <article class="producto tarjeta" data-categoria="postre">
+          <img src="img/tres-leches.jpg" alt="Porción de pastel de tres leches con crema">
+          <div class="producto-info">
+            <h3>Pastel de tres leches</h3>
+            <p>Bizcocho bañado en tres leches.</p>
+            <p class="precio">L 65</p>
+          </div>
+        </article>
+        <article class="producto tarjeta" data-categoria="postre">
+          <img src="img/cheesecake.jpg" alt="Porción de cheesecake de maracuyá con frutos rojos">
+          <div class="producto-info">
+            <h3>Cheesecake de maracuyá</h3>
+            <p>Postre del mes, fresco y cremoso.</p>
+            <p class="precio">L 75</p>
+          </div>
+        </article>
+        <article class="producto tarjeta" data-categoria="postre">
+          <img src="img/tiramisu.jpg" alt="Porción de tiramisú con cacao espolvoreado">
+          <div class="producto-info">
+            <h3>Tiramisú</h3>
+            <p>Con nuestro espresso y cacao.</p>
+            <p class="precio">L 70</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="pie">
+    <p>&copy; 2026 Café Aroma de Copán · Copán Ruinas, Honduras</p>
+    <p>Fotos: Wikimedia Commons (<a href="galeria.html#creditos">créditos</a>)</p>
+  </footer>
+
+</body>
+
+</html>

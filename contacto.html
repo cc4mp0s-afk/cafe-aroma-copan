@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Café Aroma de Copán</title>
+  <meta name="description" content="Escríbenos, consulta nuestro horario y ubicación en Copán Ruinas.">
+  <meta name="author" content="Cristhian Campos">
+
+  <!-- Tipografías: Lora (títulos) y Nunito Sans (párrafos) + iconos Material Symbols -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;1,500&family=Nunito+Sans:wght@300;400;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,300,0,0">
+
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ================= HEADER: menú superior que lleva a cada página ================= -->
+  <header class="encabezado">
+    <a href="index.html" class="logo">
+      <span class="material-symbols-rounded" aria-hidden="true">coffee</span>
+      Aroma de Copán
+    </a>
+
+    <nav class="nav" id="navPrincipal" aria-label="Menú principal">
+      <ul class="nav-lista">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- Botón hamburguesa: solo se ve en móvil y tableta -->
+    <button class="btn-menu" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="navPrincipal">
+      <span class="material-symbols-rounded" aria-hidden="true">menu</span>
+    </button>
+  </header>
+
+  <!-- ================= SIDEBAR: accesos rápidos (se puede plegar) ================= -->
+  <aside class="sidebar" aria-label="Accesos rápidos">
+    <header class="sidebar_header">
+      <span class="sidebar_titulo">Accesos rápidos</span>
+      <button class="sidebar_toogler" aria-label="Plegar barra lateral">
+        <span class="material-symbols-rounded" aria-hidden="true">chevron_left</span>
+      </button>
+    </header>
+
+    <nav class="sidebar_nav" aria-label="Accesos rápidos">
+      <ul class="nav_list">
+        <li>
+          <a href="https://wa.me/50499999999" class="nav_link" target="_blank" rel="noopener">
+            <span class="nav_icon material-symbols-rounded" aria-hidden="true">chat</span>
+            <span class="nav_label">Pedir por WhatsApp</span>
+          </a>
+        </li>
+        <li>
+          <a href="contacto.html#horario" class="nav_link">
+            <span class="nav_icon material-symbols-rounded" aria-hidden="true">schedule</span>
+            <span class="nav_label">Horario</span>
+          </a>
+        </li>
+        <li>
+          <a href="contacto.html#ubicacion" class="nav_link">
+            <span class="nav_icon material-symbols-rounded" aria-hidden="true">location_on</span>
+            <span class="nav_label">Ubicación</span>
+          </a>
+        </li>
+        <li>
+          <a href="index.html#promo" class="nav_link">
+            <span class="nav_icon material-symbols-rounded" aria-hidden="true">local_offer</span>
+            <span class="nav_label">Promoción</span>
+          </a>
+        </li>
+      </ul>
+
+      <div>
+        <p class="sidebar_promo">
+          <strong>2x1 en americanos</strong>
+          Lunes y martes de 2:00 a 4:00 p.m.
+        </p>
+        <ul class="nav_list">
+          <li>
+            <button class="nav_link" id="btnTema" aria-label="Cambiar a tema oscuro">
+              <span class="nav_icon material-symbols-rounded" aria-hidden="true">dark_mode</span>
+              <span class="nav_label">Tema oscuro</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </aside>
+
+  <main>
+    <section class="cabecera-pagina">
+      <h1>Contacto</h1>
+      <p>¿Pedidos para eventos o alguna pregunta? Escríbenos y te respondemos el mismo día.</p>
+    </section>
+
+    <section class="seccion contacto" aria-label="Formulario y datos de contacto">
+      <!-- novalidate: desactiva la validación del navegador para usar la nuestra en JS -->
+      <form id="formContacto" class="formulario tarjeta" novalidate>
+        <div class="campo">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" aria-describedby="error-nombre">
+          <span class="error" id="error-nombre"></span>
+        </div>
+        <div class="campo">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" aria-describedby="error-correo">
+          <span class="error" id="error-correo"></span>
+        </div>
+        <div class="campo">
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="9999-9999" aria-describedby="error-telefono">
+          <span class="error" id="error-telefono"></span>
+        </div>
+        <div class="campo">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje" aria-describedby="error-mensaje"></textarea>
+          <span class="error" id="error-mensaje"></span>
+        </div>
+        <button type="submit" class="boton">Enviar mensaje</button>
+        <p class="exito" id="exito" role="status"></p>
+      </form>
+
+      <div class="datos tarjeta">
+        <h2 id="horario">Horario</h2>
+        <ul>
+          <li>Lunes a viernes: 7:00 a.m. – 8:00 p.m.</li>
+          <li>Sábado: 8:00 a.m. – 9:00 p.m.</li>
+          <li>Domingo: 8:00 a.m. – 5:00 p.m.</li>
+        </ul>
+        <h2 id="ubicacion">Ubicación</h2>
+        <p>Barrio El Centro, media cuadra al norte del parque central, Copán Ruinas.</p>
+        <h2>Teléfono</h2>
+        <p>+504 9999-9999</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="pie">
+    <p>&copy; 2026 Café Aroma de Copán · Copán Ruinas, Honduras</p>
+    <p>Fotos: Wikimedia Commons (<a href="galeria.html#creditos">créditos</a>)</p>
+  </footer>
+
+</body>
+
+</html>

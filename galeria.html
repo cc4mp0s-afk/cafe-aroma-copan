@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería | Café Aroma de Copán</title>
+  <meta name="description" content="Fotos de nuestras bebidas y postres en Café Aroma de Copán.">
+  <meta name="author" content="Cristhian Campos">
+
+  <!-- Tipografías: Lora (títulos) y Nunito Sans (párrafos) + iconos Material Symbols -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;1,500&family=Nunito+Sans:wght@300;400;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,300,0,0">
+
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ================= HEADER: menú superior que lleva a cada página ================= -->
+  <header class="encabezado">
+    <a href="index.html" class="logo">
+      <span class="material-symbols-rounded" aria-hidden="true">coffee</span>
+      Aroma de Copán
+    </a>
+
+    <nav class="nav" id="navPrincipal" aria-label="Menú principal">
+      <ul class="nav-lista">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="galeria.html" aria-current="page">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- Botón hamburguesa: solo se ve en móvil y tableta -->
+    <button class="btn-menu" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="navPrincipal">
+      <span class="material-symbols-rounded" aria-hidden="true">menu</span>
+    </button>
+  </header>
+
+  <!-- ================= SIDEBAR: accesos rápidos (se puede plegar) ================= -->
+  <aside class="sidebar" aria-label="Accesos rápidos">
+    <header class="sidebar_header">
+      <span class="sidebar_titulo">Accesos rápidos</span>
+      <button class="sidebar_toogler" aria-label="Plegar barra lateral">
+        <span class="material-symbols-rounded" aria-hidden="true">chevron_left</span>
+      </button>
+    </header>
+
+    <nav class="sidebar_nav" aria-label="Accesos rápidos">
+      <ul class="nav_list">
+        <li>
+          <a href="https://wa.me/50499999999" class="nav_link" target="_blank" rel="noopener">
+            <span class="nav_icon material-symbols-rounded" aria-hidden="true">chat</span>
+            <span class="nav_label">Pedir por WhatsApp</span>
+          </a>
+        </li>
+        <li>
+          <a href="contacto.html#horario" class="nav_link">
+            <span class="nav_icon material-symbols-rounded" aria-hidden="true">schedule</span>
+            <span class="nav_label">Horario</span>
+          </a>
+        </li>
+        <li>
+          <a href="contacto.html#ubicacion" class="nav_link">
+            <span class="nav_icon material-symbols-rounded" aria-hidden="true">location_on</span>
+            <span class="nav_label">Ubicación</span>
+          </a>
+        </li>
+        <li>
+          <a href="index.html#promo" class="nav_link">
+            <span class="nav_icon material-symbols-rounded" aria-hidden="true">local_offer</span>
+            <span class="nav_label">Promoción</span>
+          </a>
+        </li>
+      </ul>
+
+      <div>
+        <p class="sidebar_promo">
+          <strong>2x1 en americanos</strong>
+          Lunes y martes de 2:00 a 4:00 p.m.
+        </p>
+        <ul class="nav_list">
+          <li>
+            <button class="nav_link" id="btnTema" aria-label="Cambiar a tema oscuro">
+              <span class="nav_icon material-symbols-rounded" aria-hidden="true">dark_mode</span>
+              <span class="nav_label">Tema oscuro</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </aside>
+
+  <main>
+    <section class="cabecera-pagina">
+      <h1>Galería</h1>
+      <p>Toca una foto para verla en grande.</p>
+    </section>
+
+    <section class="seccion" aria-label="Fotos">
+      <div class="galeria">
+        <img src="img/barista.jpg" alt="Barista sirviendo leche sobre un café">
+        <img src="img/capuchino.jpg" alt="Capuchino con arte latte">
+        <img src="img/granos.jpg" alt="Granos de café tostado">
+        <img src="img/latte.jpg" alt="Latte con arte en vaso de vidrio">
+        <img src="img/cheesecake.jpg" alt="Porción de cheesecake de maracuyá">
+        <img src="img/barista-2.jpg" alt="Barista preparando un café en la barra">
+        <img src="img/frappe.jpg" alt="Frappé de café en vaso de vidrio">
+        <img src="img/tres-leches.jpg" alt="Pastel de tres leches">
+        <img src="img/espresso.jpg" alt="Espresso recién servido">
+      </div>
+    </section>
+
+    <section class="seccion creditos" id="creditos">
+      <h2>Créditos de las fotos</h2>
+      <p>Fotos de <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>:</p>
+      <ul>
+        <li>Barista pouring milk – Tim Wright (CC0)</li>
+        <li>Barista pouring coffee – James Sutton (CC0)</li>
+        <li>Latte art on cappuccino – Drew Coffman (CC0)</li>
+        <li>Roasted coffee beans – Daniel Ruswick (CC0)</li>
+        <li>Espresso Coffee 01 – Jubair1985 (CC0)</li>
+        <li>Caffe Latte at Pulse Cafe – B adger1 (CC0)</li>
+        <li>Cafe frape glas – philleb (CC0)</li>
+        <li>Tres Leches Cake – Lorelei Norman (CC0)</li>
+        <li>Italian Tiramisu – Andy Li (CC0)</li>
+        <li>Cup of espresso 02 – Kritzolina (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>)</li>
+        <li>Passion fruit & raspberry cheesecake – Andy Li (CC0)</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Ventana modal de la galería -->
+  <dialog class="modal" id="modal" aria-label="Foto ampliada">
+    <button class="modal-cerrar" id="modalCerrar" aria-label="Cerrar foto">
+      <span class="material-symbols-rounded" aria-hidden="true">close</span>
+    </button>
+    <img src="" alt="" id="modalImg">
+    <p id="modalTexto"></p>
+  </dialog>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="pie">
+    <p>&copy; 2026 Café Aroma de Copán · Copán Ruinas, Honduras</p>
+    <p>Fotos: Wikimedia Commons (<a href="galeria.html#creditos">créditos</a>)</p>
+  </footer>
+
+</body>
+
+</html>
